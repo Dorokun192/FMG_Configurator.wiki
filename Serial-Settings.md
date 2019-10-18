@@ -230,4 +230,4 @@ Set this event to the comboboxitems of the ParityComboBox. Use "Selected" event 
 Congratulations! Now we're finished with the **SerialSettings** window. 1 down, 5 to go!
 On to the next window, my faithful adventurer!
 
-[Main Window](MainWindow.md)
+[Main Window](https://github.com/Dorokun192/FMG_Configurator/wiki/Main-Window)
