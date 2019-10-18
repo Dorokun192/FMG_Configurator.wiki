@@ -325,4 +325,4 @@ private void SerialClose_Click(object sender, RoutedEventArgs e)
     CloseButton.IsEnabled = false;
 }
 ```
-We're done! Hats off to you for finishing it on your own! I'm so proud of you. Next up, we will tackle the last window, [ModbusSettings](ModbusSettings.md). Goodluck!
+We're done! Hats off to you for finishing it on your own! I'm so proud of you. Next up, we will tackle the last window, [ModbusSettings](https://github.com/Dorokun192/FMG_Configurator/wiki/IPMaskTextBox). Goodluck!
