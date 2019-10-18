@@ -190,4 +190,4 @@ Once the data has been received we enable the buttons, change the value of textb
 We now have finished creating the mainWindow! Good job!
 Only a few more windows to go, and we will be finished before you can say **"I need help and work is the only thing that makes me happy right now because I don't feel worthless at all in here"** :smile:
 
-[Net Settings](NetSettings.md)
+[Net Settings](https://github.com/Dorokun192/FMG_Configurator/wiki/Network-Settings)
