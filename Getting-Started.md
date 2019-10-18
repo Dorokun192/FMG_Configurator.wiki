@@ -1,5 +1,3 @@
-# Getting Started
-
 First, we need to create  a project in Visual Studio.
 
 1. Open Visual Studio 2019 and choose "Create a new project"
