@@ -3,7 +3,7 @@
 First, we need to create  a project in Visual Studio.
 
 1. Open Visual Studio 2019 and choose "Create a new project"
-![vs](img/vsstart.png "VS start")
+![](https://github.com/Dorokun192/FMG_Configurator/blob/master/img/vsstart.png "VS start")
 
 2. Select "WPF App (.NET Framework)" with your preferred language. For this project I used C#.
 ![v](img/vscreate.png "VS create project")
