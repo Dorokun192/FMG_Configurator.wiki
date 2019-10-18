@@ -59,6 +59,6 @@ As you can see, I've set the theme to be "Dark", but you can do light theme if y
 
 Now we're finished with setting up the project. Onwards to the next process!
 
-[Serial Settings](SerialSettings.md)
+[Serial Settings](https://github.com/Dorokun192/FMG_Configurator/wiki/Serial-Settings)
 
 
