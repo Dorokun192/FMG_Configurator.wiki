@@ -4,7 +4,7 @@ This window will handle all events related to network and MQTT connection.
 First of all, I want to congratulate you for getting this far, it means that you really want to learn about this software. Have you patted yourself on the back? Good. Let's proceed.
 
 ## Prerequisite
-You must first create a userControl for your IPMaskTextBox. This is also critical. Go to [IPMaskTextBox.md](IPMaskTextBox.md) before continuing right here.
+You must first create a userControl for your IPMaskTextBox. This is also critical. Go to [IPMaskTextBox.md](https://github.com/Dorokun192/FMG_Configurator/wiki/IPMaskTextBox) before continuing right here.
 
 The next prerequisite is that you know what are the groupings of the parameters, such as for DCHP, inside it has the IP address, Subnet Mask, and Gateway. Then for DNS, it has DNS1 and DNS2. This is important for creating the UI later. I will not show the xaml code exactly but you'll get the picture of how it should look like. Also, again, the whole source code will be included together with this documentation.
 
@@ -325,4 +325,4 @@ private void SerialClose_Click(object sender, RoutedEventArgs e)
     CloseButton.IsEnabled = false;
 }
 ```
-We're done! Hats off to you for finishing it on your own! I'm so proud of you. Next up, we will tackle the last window, [ModbusSettings](https://github.com/Dorokun192/FMG_Configurator/wiki/IPMaskTextBox). Goodluck!
+We're done! Hats off to you for finishing it on your own! I'm so proud of you. Next up, we will tackle the last window, [ModbusSettings](https://github.com/Dorokun192/FMG_Configurator/wiki/MODBUS-Settings). Goodluck!
